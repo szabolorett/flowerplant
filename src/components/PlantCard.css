@@ -1,0 +1,35 @@
+.plant-card {
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px;
+  background-color: #083d25;
+}
+.plant-card img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+.plant-card h2 {
+  font-size: 25px;
+  margin: 10px 0;
+  font-weight: bold;
+  color: #fff;
+}
+.plant-card p {
+  font-size: 14px;
+  color: #fff;
+}
+
+.plant-card .water-button {
+  background-color: #4CAF50;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.plant-card .water-button:hover {
+  background-color: #1a301b;
+}
+
+

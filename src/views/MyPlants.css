@@ -1,0 +1,52 @@
+.my-plants {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin: 20px 0;
+}
+
+.my-plants h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.my-plants p {
+  font-size: 16px;
+  color: #555;
+}
+
+.my-plants form {
+  display: flex;
+  flex-direction: column;
+}
+
+.my-plants form div {
+  margin-bottom: 15px;
+}
+
+.my-plants form label {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.my-plants form input,
+.my-plants form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.my-plants form button {
+  padding: 10px 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.my-plants form button:hover {
+  background-color: #218838;
+}

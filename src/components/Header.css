@@ -1,0 +1,39 @@
+.header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+.main-header {
+  font-size: 24px;
+  font-weight: bold;
+}
+.link.header-link {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+.link.header-link:hover {
+  text-decoration: underline;
+}
+.link.header-link.active {
+  font-weight: bold;
+}
+.header nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  
+}
+.header nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 50px;
+}
+.header nav a:hover {
+  text-decoration: underline;
+}
+.header nav a.active {
+  font-weight: bold;
+}
